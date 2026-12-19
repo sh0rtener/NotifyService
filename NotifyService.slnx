@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/NotifyService.DatabaseConsumer/NotifyService.DatabaseConsumer.csproj" />
+    <Project Path="src/NotifyService.Producer/NotifyService.Producer.csproj" />
+  </Folder>
+</Solution>
